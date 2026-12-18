@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm MelissaKoala 🌌
 
-<!--
-**MelissaKoala/MelissaKoala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · Swift
 
-Here are some ideas to get you started:
+**Tech I use:** `C++` · `Swift` · `Java & Kotlin` · `SQL & PostgreSQL` · `Python & Flask` · `Python & FastAPI`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🗣️ Native Norwegian, fluent Turkish
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Swedish and Portuguese
+
+### When I'm not coding
+
+- Enjoys dogs and film photography
+- Will happily debate editor themes
+
+### On my radar
+
+- web performance
+- databases
+- developer tooling
